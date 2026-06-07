@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ORAYAN — Under Construction</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #000;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0px;
+      font-family: 'Helvetica Neue', sans-serif;
+      scroll-behavior: auto;
+    }
+
+    .logo img {
+      width: 420px;
+      max-width: 85vw;
+      opacity: 0;
+      animation: fadein 1.2s ease forwards 0.2s;
+    }
+
+    .video-box {
+      width: 520px;
+      max-width: 88vw;
+      opacity: 0;
+      animation: fadein 1.2s ease forwards 0.7s;
+    }
+
+    .video-box video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+    }
+
+    .message {
+      text-align: center;
+      opacity: 0;
+      animation: fadein 1.2s ease forwards 1.2s;
+    }
+
+    .message p {
+      color: rgb(255, 255, 255);
+      font-size: 0.78rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+    }
+
+    @keyframes fadein {
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">
+    <img src="images/orayant.png" alt="ORAYAN" />
+  </div>
+
+  <div class="video-box">
+    <video autoplay muted loop playsinline>
+      <source src="images/animation.gif.mp4" type="video/mp4" />
+    </video>
+  </div>
+
+  <div class="message">
+    <p>Under Construction &nbsp;—&nbsp; Coming Soon 🏗️</p>
+  </div>
+
+</body>
+</html>
